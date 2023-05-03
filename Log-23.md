@@ -8,7 +8,7 @@
 - [x] Obsidian 사용법 숙지
 - [x] 4월달 계획표 수립
 - [ ] 주택 청약 가입
-
+O
 ## 29 Wed
 - [x] [[한문]] 공부 방법 정리 - 종근
 	- [x] google spread sheet 에 파일로 관리
@@ -17,7 +17,7 @@
 - [x] 미적분 인강 결정 - 완아 
 - [x] 민사고 입시 관련 정보 수집
 	- [2023 신입생 선발 일정 및 방법](고교선택)
-- [x] [영어 vocabulary 공부](영어) 준비 - 종근
+- [x] [영어 vocabulary 공부](영어) 준비 - 종근 1
 - [ ] ~~과학 인강 수업~~
 - [x] [중고필수단어 관련 블로그 읽기](https://m.blog.naver.com/g1000m/221304478358)
 - [x] TED: [Study of Happiness](https://youtu.be/8KkKuTCFvzI)
@@ -64,7 +64,7 @@
 - [x] 수학학원이요
 
 ## 04 Tue
-- [ ] [Psychology of urge to break rules](https://youtu.be/gdJwW-NhObU)
+- [ ] [TED: Psychology of urge to break rules](https://youtu.be/gdJwW-NhObU)
 - [x] 미적분개념총정리.pdf 출력 - 바종
 
 ## 05 Wed
@@ -76,6 +76,29 @@
 - [x] 영어학원
 
 ## 10 Mon
-- [ ] 수학학원 숙제
+- [x] 수학학원 숙제
 - [ ] 아이폰 사용/비사용 에 대한 근거 자료 만들기
-- [ ] 
+
+## 11 Tue
+- [x] 수학학원 7:30~10:00
+- [x] 시험계획세우기 ㅗ
+
+## 12 Wed
+- [x] 역사 수행 준비
+- [x] 과학 1단원 <물질 변화와 화학 반응식> 복습 필기
+- [x] 시험 대비 교재 체크/구매
+- [x] 과학 소단원 1개 복습 문제 풀이
+
+## 14 Fri
+- [x] 수학 보강
+- [x] 과학 1단원 <화학 반응의 규칙> 복습 필기
+
+## 17 Mon
+- [ ] [TED: what our language habits reveal]([Steven Pinker: What our language habits reveal](https://www.ted.com/talks/steven_pinker_what_our_language_habits_reveal?utm_source=rn-app-share&utm_medium=social&utm_campaign=tedspread))
+
+## 25 Tue
+- [x] 과학 필기
+- [x] 오투 오답 정리
+- [x] 국어 필기 
+- [x] 평가 문제집 풀이
+- [ ] 영어 외부 지문 암기
