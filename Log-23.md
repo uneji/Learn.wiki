@@ -9,7 +9,7 @@
 - [x] 4월달 계획표 수립
 - [ ] 주택 청약 가입
 O
-## 29 Wed
+## 29 Wed O
 - [x] [[한문]] 공부 방법 정리 - 종근
 	- [x] google spread sheet 에 파일로 관리
 	- 기존 컬럼: 간자, 번자, 의미, 음, 부수, 중국어음 (단일화)
@@ -20,7 +20,7 @@ O
 - [x] [영어 vocabulary 공부](영어) 준비 - 종근 1
 - [ ] ~~과학 인강 수업~~
 - [x] [중고필수단어 관련 블로그 읽기](https://m.blog.naver.com/g1000m/221304478358)
-- [x] TED: [Study of Happiness](https://youtu.be/8KkKuTCFvzI)
+- [x] TED: [Study of Happiness](https://youtu.be/8KkKuTCFvzI) 4
 - [x] [23년도서울대입시 결과](http://www.veritas-a.com/news/articleView.html?idxno=448386#_mobwcvr2) 읽기
 - [x] 미술 수행 자료 조사
 - [x] 과학 수행 준비  🥰꼭 하삼!!!  
@@ -102,3 +102,7 @@ O
 - [x] 국어 필기 
 - [x] 평가 문제집 풀이
 - [ ] 영어 외부 지문 암기
+
+# May
+## 5 Fri
+- [ ] 쎈 빠진 부분 메꿔넣기 (B)
