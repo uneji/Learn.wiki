@@ -45,6 +45,7 @@
 ## 고교 선택
 * [상위권고등학교 지도에서 보기](https://jonggun33.github.io/learnweb/mapping/highschools.html)
 - [[고교선택]]
+- [[민사고입시]]
 
 ---
 # 고등학교

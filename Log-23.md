@@ -106,3 +106,26 @@ O
 # May
 ## 5 Fri
 - [ ] 쎈 빠진 부분 메꿔넣기 (B)
+
+## 14 Sun
+- [ ] https://youtu.be/nPOQQp8CCls
+- [ ] 
+
+# Jun
+
+## 1 Thur
+- [x] 영어 숙제 완료
+- [x] 영어 학원 가기 
+- [x] 읽고 싶은 책 빌리기
+- [x] 빌린 책 읽기 
+- [ ] 집에 있는 경시 문제집 확인
+- [x] 과학 진도 복습
+
+## 2 Fri
+- [x] 과학 진도 복습
+- [x] 과학 자습서 구매하기
+- [ ] 경시 기하 문제집 풀기
+## 23 Fri
+- [ ] TED: [Kate Raworth: A healthy economy should be designed to thrive, not grow](https://www.ted.com/talks/kate_raworth_a_healthy_economy_should_be_designed_to_thrive_not_grow?utm_source=rn-app-share&utm_medium=social&utm_campaign=tedspread)
+- [ ] TED: [Steven Pinker: What our language habits reveal](https://www.ted.com/talks/steven_pinker_what_our_language_habits_reveal?utm_source=rn-app-share&utm_medium=social&utm_campaign=tedspread)
+- [ ] 
